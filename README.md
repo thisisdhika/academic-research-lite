@@ -41,6 +41,19 @@ Same file works as a plain prompt.
 
 Re-attach per chat (or put it in a Project's files if your plan has Projects). Custom instructions are too short for the full file.
 
+## Install on Gemini
+
+Gemini Skills accept the same file. Requires age 18+ and a signed-in account ([Google help](https://support.google.com/gemini/answer/17094296)). Steps are for the web app:
+
+1. Download `academic-research-lite.zip` or `SKILL.md` from [Releases](../../releases/latest).
+2. Go to gemini.google.com > **Customize** in the sidebar (or **More** first) > **Skills**.
+3. **Create** > **Upload**, select the file, **Open**, then **Upload**.
+4. Review, then **Create**. Keep the skill turned on.
+
+Use: type `/` (or `@`) in a chat and select the skill, or just ask; active skills are used when relevant.
+
+Google's page does not say which plans include Skills. Third-party guides say free personal accounts do; work/school availability is reported inconsistently. Gems are being replaced by Skills, so don't set this up as a Gem.
+
 ## Install on Claude Code
 
 ```sh

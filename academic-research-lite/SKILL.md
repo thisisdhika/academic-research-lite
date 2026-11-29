@@ -1,6 +1,6 @@
 ---
 name: academic-research-lite
-description: Single-agent academic research workflow for chat: scope, route sources, verify citations, draft, self-review. Use for papers, literature reviews, research questions. No subagents or hooks needed.
+description: "Single-agent academic research workflow for chat: scope, route sources, verify citations, draft, self-review. Use for papers, literature reviews, research questions. No subagents or hooks needed."
 ---
 
 # Academic Research Lite
