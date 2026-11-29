@@ -1,0 +1,12 @@
+# Changelog
+
+All notable changes to this project are documented here. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [SemVer](https://semver.org/).
+
+## [1.0.0] - 2026-11-29
+
+### Added
+- `academic-research-lite` skill: 7-stage single-agent research workflow (scope, routing, gather, verify, synthesize, draft, self-review).
+- Fallback-chain source routing, access ledger, verification levels.
+- Tight-budget, draft-review, and quick-answer modes.
+- `scripts/build-zip.sh` for claude.ai upload ZIP.
+- Manual test prompts in `tests/test-prompts.md`.
