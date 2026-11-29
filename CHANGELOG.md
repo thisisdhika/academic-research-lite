@@ -10,3 +10,8 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 - Tight-budget, draft-review, and quick-answer modes.
 - `scripts/build-zip.sh` for claude.ai upload ZIP.
 - Manual test prompts in `tests/test-prompts.md`.
+
+## [Unreleased]
+
+### Added
+- README: usage on ChatGPT Free and other chats (attach or paste SKILL.md).

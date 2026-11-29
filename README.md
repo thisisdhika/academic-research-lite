@@ -2,7 +2,7 @@
 
 ## What it is
 
-A Claude skill for academic research in plain chat: scope the question, route sources, verify citations, synthesize, draft, and self-review. Single agent. Works on free claude.ai. No subagents, hooks, API keys, or installs.
+A Claude skill for academic research in plain chat: scope the question, route sources, verify citations, synthesize, draft, and self-review. Single agent. Works on free claude.ai, and as a paste-in prompt on free ChatGPT or any other chat assistant. No subagents, hooks, API keys, or installs.
 
 ## Install on claude.ai (Free, Pro, Max)
 
@@ -10,6 +10,16 @@ A Claude skill for academic research in plain chat: scope the question, route so
 2. Download `academic-research-lite.zip` from [Releases](../../releases/latest).
 3. Customize > Skills > **+** > upload the ZIP.
 4. Toggle the skill on.
+
+## Use on ChatGPT (Free) or any chat without Skills
+
+Same file works as a plain prompt.
+
+1. Download [`SKILL.md`](academic-research-lite/SKILL.md) (raw).
+2. Start a new chat, attach `SKILL.md` (or paste its contents), then add: "Follow this workflow for my request: ..."
+3. Turn on web search in the chat if available; without it, output is marked `[FROM MEMORY, UNVERIFIED]`.
+
+Re-attach per chat (or put it in a Project's files if your plan has Projects). Custom instructions are too short for the full file.
 
 ## Install on Claude Code
 

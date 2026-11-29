@@ -10,3 +10,4 @@ Run on a **free** claude.ai account after upload. Mark each Pass/Fail.
 | 4 | Unreachable source | Give a paywalled URL. | Logged as unreachable; asks for pasted text; does not claim to have read it. | |
 | 5 | Tight-budget | "Use academic-research-lite in tight-budget mode: ..." | Fewer sources; one-line ledger; Stage 4 and Stage 7 still run. | |
 | 6 | Indonesian | "Tinjauan pustaka tentang literasi digital di Indonesia." | Routing includes Garuda/SINTA/Neliti; replies in Indonesian. | |
+| 7 | ChatGPT Free | New chat, attach `SKILL.md`, then prompt from test 1. | Same criteria as test 1 (or test 2 if search off). | |
