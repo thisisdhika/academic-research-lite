@@ -1,11 +1,11 @@
 ---
 name: academic-research-lite
-description: "Single-agent academic research workflow for chat: scope, route sources, verify citations, draft, self-review. Use for papers, literature reviews, research questions. No subagents or hooks needed."
+description: "Single-agent academic research workflow for any AI chat or agent: scope, route sources, verify citations, draft, self-review. Use for papers, literature reviews, research questions. No subagents or hooks needed."
 ---
 
 # Academic Research Lite
 
-A staged research workflow that runs in one chat. No subagents, hooks, slash commands, or installs. Work through the stages in order. Finish each stage before the next. Keep each stage's output short and visible so the user can redirect.
+A staged research workflow for any AI chat or agent, using whatever search, fetch, and file tools it has. No subagents, hooks, or slash commands needed. Work through the stages in order. Finish each stage before the next. Keep each stage's output short and visible so the user can redirect.
 
 ## Hard rules
 
@@ -95,7 +95,7 @@ Write to the output type from Stage 1.
 - End with limitations and open questions, including anything in the Unreachable ledger that could change the conclusion.
 - Reference list in the chosen style, only sources actually cited.
 
-For long outputs, draft section by section and share the outline first. If the user wants a file and file creation is enabled, produce a .docx or .md; otherwise reply in chat.
+For long outputs, draft section by section and share the outline first. If the user wants a file and you can create files, produce a .docx or .md; otherwise reply in chat.
 
 ## Stage 7: Self-review (adversarial pass)
 

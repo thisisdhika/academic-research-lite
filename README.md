@@ -28,6 +28,11 @@ This applies to the current chat only. Sending just the repo link may not work: 
 
 Pick your assistant. Menus and plan limits change; check the vendor's help pages.
 
+### Any AI agent (coding agents, CLIs, IDE assistants)
+
+- **Supports `SKILL.md` skills:** copy the `academic-research-lite/` folder into that agent's skills directory (see its docs for the path).
+- **No skills support:** save `SKILL.md` in your project and tell the agent: "Read academic-research-lite/SKILL.md and follow it for this request: ...". For repeated use, add that line to the agent's instructions file (e.g. `AGENTS.md`), limited to research requests.
+
 ### ChatGPT, or any chat without Skills
 
 Same file works as a plain prompt.
