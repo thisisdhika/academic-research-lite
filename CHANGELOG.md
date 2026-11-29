@@ -2,6 +2,11 @@
 
 All notable changes to this project are documented here. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [SemVer](https://semver.org/).
 
+## [Unreleased]
+
+### Added
+- README: usage on ChatGPT Free and other chats (attach or paste SKILL.md).
+
 ## [1.0.0] - 2026-11-29
 
 ### Added
@@ -10,8 +15,3 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 - Tight-budget, draft-review, and quick-answer modes.
 - `scripts/build-zip.sh` for claude.ai upload ZIP.
 - Manual test prompts in `tests/test-prompts.md`.
-
-## [Unreleased]
-
-### Added
-- README: usage on ChatGPT Free and other chats (attach or paste SKILL.md).
