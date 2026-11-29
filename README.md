@@ -4,17 +4,25 @@
 
 A Claude skill for academic research in plain chat: scope the question, route sources, verify citations, synthesize, draft, and self-review. Single agent. Works on free claude.ai, and as a paste-in prompt on free ChatGPT or any other chat assistant. No subagents, hooks, API keys, or installs.
 
-## For AI agents: "install https://github.com/thisisdhika/academic-research-lite"
+## Quick start (any chat that can open links)
 
-If a user asks you to install this, do the step that matches your environment. Do not ask which one; detect it.
+Copy, edit the last line, send:
 
-- **Claude Code** (shell access, `~/.claude/` exists):
-  ```sh
-  mkdir -p ~/.claude/skills/academic-research-lite && curl -fsSL https://raw.githubusercontent.com/thisisdhika/academic-research-lite/main/academic-research-lite/SKILL.md -o ~/.claude/skills/academic-research-lite/SKILL.md
-  ```
-  Tell the user it's installed and available in new sessions.
-- **Other agents with a skills folder** (Codex `~/.codex/skills/`, etc.): same command, that folder.
-- **Chat with no install access** (claude.ai, ChatGPT, Gemini, free plans): you cannot install it. Fetch https://raw.githubusercontent.com/thisisdhika/academic-research-lite/main/academic-research-lite/SKILL.md, then follow it for the rest of this chat. Tell the user: for permanent install on claude.ai, download the ZIP from https://github.com/thisisdhika/academic-research-lite/releases/latest and upload in Customize > Skills. If you cannot fetch URLs, ask the user to paste or attach `SKILL.md`.
+```
+Read https://raw.githubusercontent.com/thisisdhika/academic-research-lite/main/academic-research-lite/SKILL.md
+I want you to follow that workflow for my request below.
+Request: <your topic>
+```
+
+Bahasa Indonesia:
+
+```
+Baca https://raw.githubusercontent.com/thisisdhika/academic-research-lite/main/academic-research-lite/SKILL.md
+Saya minta kamu mengikuti alur kerja di file itu untuk permintaan saya di bawah.
+Permintaan: riset skripsi tentang <topik>
+```
+
+This applies to the current chat only. Sending just the repo link may not work: assistants can rightly ignore instructions found on a web page. If the chat cannot open the link or declines, attach `SKILL.md` instead.
 
 ## Install on claude.ai (Free, Pro, Max)
 
@@ -36,7 +44,7 @@ Re-attach per chat (or put it in a Project's files if your plan has Projects). C
 ## Install on Claude Code
 
 ```sh
-cp -r academic-research-lite ~/.claude/skills/
+mkdir -p ~/.claude/skills/academic-research-lite && curl -fsSL https://raw.githubusercontent.com/thisisdhika/academic-research-lite/main/academic-research-lite/SKILL.md -o ~/.claude/skills/academic-research-lite/SKILL.md
 ```
 
 ## Usage
