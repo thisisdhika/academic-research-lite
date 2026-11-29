@@ -4,6 +4,18 @@
 
 A Claude skill for academic research in plain chat: scope the question, route sources, verify citations, synthesize, draft, and self-review. Single agent. Works on free claude.ai, and as a paste-in prompt on free ChatGPT or any other chat assistant. No subagents, hooks, API keys, or installs.
 
+## For AI agents: "install https://github.com/thisisdhika/academic-research-lite"
+
+If a user asks you to install this, do the step that matches your environment. Do not ask which one; detect it.
+
+- **Claude Code** (shell access, `~/.claude/` exists):
+  ```sh
+  mkdir -p ~/.claude/skills/academic-research-lite && curl -fsSL https://raw.githubusercontent.com/thisisdhika/academic-research-lite/main/academic-research-lite/SKILL.md -o ~/.claude/skills/academic-research-lite/SKILL.md
+  ```
+  Tell the user it's installed and available in new sessions.
+- **Other agents with a skills folder** (Codex `~/.codex/skills/`, etc.): same command, that folder.
+- **Chat with no install access** (claude.ai, ChatGPT, Gemini, free plans): you cannot install it. Fetch https://raw.githubusercontent.com/thisisdhika/academic-research-lite/main/academic-research-lite/SKILL.md, then follow it for the rest of this chat. Tell the user: for permanent install on claude.ai, download the ZIP from https://github.com/thisisdhika/academic-research-lite/releases/latest and upload in Customize > Skills. If you cannot fetch URLs, ask the user to paste or attach `SKILL.md`.
+
 ## Install on claude.ai (Free, Pro, Max)
 
 1. Settings > Capabilities: turn on **Code execution and file creation**.

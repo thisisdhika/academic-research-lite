@@ -6,6 +6,7 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 
 ### Added
 - README: usage on ChatGPT Free and other chats (attach or paste SKILL.md).
+- README: agent-readable install instructions for "install <repo URL>" prompts.
 
 ## [1.0.0] - 2026-11-29
 
