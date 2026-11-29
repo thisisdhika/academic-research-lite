@@ -2,6 +2,11 @@
 
 All notable changes to this project are documented here. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [SemVer](https://semver.org/).
 
+## [Unreleased]
+
+### Changed
+- Docs are assistant-neutral; install guides grouped under one section.
+
 ## [1.0.1] - 2026-11-29
 
 ### Fixed

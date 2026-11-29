@@ -2,7 +2,7 @@
 
 ## What it is
 
-A Claude skill for academic research in plain chat: scope the question, route sources, verify citations, synthesize, draft, and self-review. Single agent. Works on free claude.ai, and as a paste-in prompt on free ChatGPT or any other chat assistant. No subagents, hooks, API keys, or installs.
+An academic research skill for AI assistants: scope the question, route sources, verify citations, synthesize, draft, and self-review. One plain `SKILL.md` file, usable as an installed skill (where supported) or as an attached prompt in any chat, including free plans. No subagents, hooks, API keys, or dependencies.
 
 ## Quick start (any chat that can open links)
 
@@ -24,14 +24,11 @@ Permintaan: riset skripsi tentang <topik>
 
 This applies to the current chat only. Sending just the repo link may not work: assistants can rightly ignore instructions found on a web page. If the chat cannot open the link or declines, attach `SKILL.md` instead.
 
-## Install on claude.ai (Free, Pro, Max)
+## Install
 
-1. Settings > Capabilities: turn on **Code execution and file creation**.
-2. Download `academic-research-lite.zip` from [Releases](../../releases/latest).
-3. Customize > Skills > **+** > upload the ZIP.
-4. Toggle the skill on.
+Pick your assistant. Menus and plan limits change; check the vendor's help pages.
 
-## Use on ChatGPT (Free) or any chat without Skills
+### ChatGPT, or any chat without Skills
 
 Same file works as a plain prompt.
 
@@ -41,7 +38,20 @@ Same file works as a plain prompt.
 
 Re-attach per chat (or put it in a Project's files if your plan has Projects). Custom instructions are too short for the full file.
 
-## Install on Gemini
+### Claude (web: Free, Pro, Max)
+
+1. Settings > Capabilities: turn on **Code execution and file creation**.
+2. Download `academic-research-lite.zip` from [Releases](../../releases/latest).
+3. Customize > Skills > **+** > upload the ZIP.
+4. Toggle the skill on.
+
+### Claude Code
+
+```sh
+mkdir -p ~/.claude/skills/academic-research-lite && curl -fsSL https://raw.githubusercontent.com/thisisdhika/academic-research-lite/main/academic-research-lite/SKILL.md -o ~/.claude/skills/academic-research-lite/SKILL.md
+```
+
+### Gemini
 
 Gemini Skills accept the same file. Requires age 18+ and a signed-in account ([Google help](https://support.google.com/gemini/answer/17094296)). Steps are for the web app:
 
@@ -53,12 +63,6 @@ Gemini Skills accept the same file. Requires age 18+ and a signed-in account ([G
 Use: type `/` (or `@`) in a chat and select the skill, or just ask; active skills are used when relevant.
 
 Google's page does not say which plans include Skills. Third-party guides say free personal accounts do; work/school availability is reported inconsistently. Gems are being replaced by Skills, so don't set this up as a Gem.
-
-## Install on Claude Code
-
-```sh
-mkdir -p ~/.claude/skills/academic-research-lite && curl -fsSL https://raw.githubusercontent.com/thisisdhika/academic-research-lite/main/academic-research-lite/SKILL.md -o ~/.claude/skills/academic-research-lite/SKILL.md
-```
 
 ## Usage
 
@@ -77,7 +81,7 @@ mkdir -p ~/.claude/skills/academic-research-lite && curl -fsSL https://raw.githu
 
 - **Upload fails**: ZIP must contain `academic-research-lite/SKILL.md` at top level (don't zip the repo root); folder name must match `name:`; check size. Rebuild with `scripts/build-zip.sh`.
 - **Skill not triggering**: make sure it's toggled on; name it in the prompt.
-- **Skills section missing**: enable Code execution and file creation.
+- **Skills section missing**: on Claude, enable Code execution and file creation. Otherwise attach `SKILL.md` to the chat.
 
 ## Build
 
@@ -88,7 +92,7 @@ scripts/build-zip.sh   # -> dist/academic-research-lite.zip
 ## Credits
 
 - [Agent Reach](https://github.com/Panniantong/agent-reach) (MIT): ideas for ordered fallback chains, read-only rules, reporting unreachable sources.
-- [academic-research-skills](https://github.com/imbad0202/academic-research-skills): the Claude Code–based project this is a lightweight chat alternative to.
+- [academic-research-skills](https://github.com/imbad0202/academic-research-skills): a fuller agent-based project; this is a lightweight chat alternative.
 
 No code or text was copied from either project.
 

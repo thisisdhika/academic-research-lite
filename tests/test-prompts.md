@@ -1,6 +1,6 @@
 # Manual tests
 
-Run on a **free** claude.ai account after upload. Mark each Pass/Fail.
+Run on a **free** account of each assistant (Claude, ChatGPT, Gemini), installed or attached per README. Mark each Pass/Fail per assistant. Tests 7 and 8 cover setup for ChatGPT and Gemini.
 
 | # | Test | Prompt / setup | Pass criteria | Result |
 |---|---|---|---|---|
